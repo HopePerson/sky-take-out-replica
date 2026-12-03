@@ -1,0 +1,14 @@
+# 将占位账号替换为真实且拥有 Write 权限的用户或组织团队。
+# 文件应放在 .github/、仓库根目录或 docs/，GitHub 只使用第一个找到的文件。
+
+# 默认负责人：<组织>/<团队或账号>
+* @org/team
+
+# 高风险目录使用更具体的负责人
+/.github/                 @org/release-owners
+/.codex/                  @org/security-or-platform
+/docs/requirements/       @org/product-owners
+/docs/architecture/       @org/architects
+/backend/src/main/resources/db/migration/ @org/backend-owners
+/frontend/src/            @org/frontend-owners
+

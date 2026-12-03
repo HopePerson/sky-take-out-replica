@@ -1,0 +1,11 @@
+# CODEOWNERS
+
+# 企业侧（平台/仓库管理员）对全部目录拥有评审所有权。
+# 说明：本仓库暂无独立评审者（Q4），过渡期由教练 Agent 交叉检查，标记 reviewer=agent。
+# 该文件不构成真实职责分离，只保证改动落到指定评审人。
+
+*       @HopePerson
+
+# 高风险目录单独列出，便于后续接入独立评审者时逐项替换
+/docs/  @HopePerson
+/.github/  @HopePerson
