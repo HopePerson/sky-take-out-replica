@@ -64,7 +64,7 @@
 | 证据命令 | `gh api repos/HopePerson/sky-take-out-replica/branches/main/protection`；`gh run list` |
 | 时间箱 | 0.5 天 |
 
-**当前**：仓库已建（已改为 Public，免费账户私有库不支持分支保护）、员工已加 Write、首次提交完成、CI 绿；待保护分支配置与验证。
+**当前**：**G0 已完成**。仓库已建并改为 Public（免费账户私有库不支持分支保护）；员工已加 Write 并完成两次提交；CI 绿；`main` 保护生效，实测拦截直接推送（GH006）。
 
 ## 6. G1 行为研究与需求基线（M2，第 2 周）
 
@@ -215,9 +215,9 @@
 
 | 项 | 状态 |
 | --- | --- |
-| G0 建库、邀请 | 已完成 |
-| 首次提交 + CI | **等员工执行** |
-| 保护分支 | 待 CI 首绿后由管理员配置 |
-| G1 起 | 未开始 |
+| G0 建库、邀请、首推、CI | ✅ 已完成 |
+| G0 分支保护 | ✅ 已生效，实测拦截直接推送 |
+| G0 文档定稿 | ✅ 本 PR 提交后生效 |
+| G1 需求基线 | ⬜ 下一步 |
 
-**下一步只有一个动作**：在 `E:\Projects\sky-take-out-replica` 完成首次提交与 push，贴 `gh run list` 结果。
+**下一步**：进入 G1。员工按 `docs/requirements/` 模板编写 `PRODUCT_BRIEF.md` 与 `REQUIREMENTS_LEDGER.md`，覆盖 10 条需求的成功与失败场景；教练逐条挑漏后再冻结。
