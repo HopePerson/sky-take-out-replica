@@ -64,7 +64,7 @@
 | 证据命令 | `gh api repos/HopePerson/sky-take-out-replica/branches/main/protection`；`gh run list` |
 | 时间箱 | 0.5 天 |
 
-**当前**：仓库已建（Private）、员工已加 Write、骨架与 CI 已备好；待首次 push → CI 绿 → 保护分支。
+**当前**：仓库已建（已改为 Public，免费账户私有库不支持分支保护）、员工已加 Write、首次提交完成、CI 绿；待保护分支配置与验证。
 
 ## 6. G1 行为研究与需求基线（M2，第 2 周）
 
